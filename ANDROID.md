@@ -21,8 +21,9 @@ This repository is an Android-focused fork of [WezTerm](https://github.com/wezte
 
 ## Status
 
-- Phase 1 (fork/branch/identity/docs): this revision.
-- Phase 2 (Android scaffold + JNI stub + Vulkan/GLES hello triangle): next.
+- Phase 1 (fork/branch/identity/docs): complete on branch `android`.
+- Phase 2 scaffold (Android Gradle app + JNI `ANativeWindow` stub): complete; `assembleDebug` succeeds. `libwezterm_android.so` is built with `cargo ndk` and copied into `jniLibs` locally (not tracked; CI builds it).
+- Phase 2 rendering (Vulkan/GLES triangle): next.
 - Phase 3 (PTY + proot-next echo), Phase 4 (WezTerm core/cell rendering), Phase 5 (input/IME/config/SSH/distro switching), Phase 6 (CI/verification): separate plans.
 
 See `docs/superpowers/plans/2026-12-26-wezterm-android-fork.md`.
