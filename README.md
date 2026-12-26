@@ -1,4 +1,6 @@
-# Wez's Terminal
+# WezTerm Android
+
+> **Android fork:** This tree is `wezterm-android`, an Android-focused fork of WezTerm. Desktop WezTerm remains upstream-compatible; the Android app lives in `android/`. See [ANDROID.md](ANDROID.md) for architecture and status.
 
 <img height="128" alt="WezTerm Icon" src="https://raw.githubusercontent.com/wezterm/wezterm/main/assets/icon/wezterm-icon.svg" align="left"> *A GPU-accelerated cross-platform terminal emulator and multiplexer written by <a href="https://github.com/wez">@wez</a> and implemented in <a href="https://www.rust-lang.org/">Rust</a>*
 
