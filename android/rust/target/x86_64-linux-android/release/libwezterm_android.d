@@ -1,0 +1,1 @@
+C:\Users\Andrew\ Yaw\ Ogoe\projects\wezterm-android\android\rust\target\x86_64-linux-android\release\libwezterm_android.so: C:\Users\Andrew\ Yaw\ Ogoe\projects\wezterm-android\android\rust\build.rs C:\Users\Andrew\ Yaw\ Ogoe\projects\wezterm-android\android\rust\src\lib.rs
