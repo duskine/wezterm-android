@@ -2,4 +2,5 @@
 build
 .cxx
 local.properties
-android/app/src/main/jniLibs/**/*.so
+rust/target
+app/src/main/jniLibs/**/*.so
