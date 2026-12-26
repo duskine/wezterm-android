@@ -9,10 +9,10 @@ android {
 
     defaultConfig {
         applicationId = "org.wezterm"
-        minSdk = 26
-        targetSdk = 34
+        minSdk = 24
+        targetSdk = 28
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "0.0.1"
         ndk {
             abiFilters += listOf("arm64-v8a", "x86_64")
         }

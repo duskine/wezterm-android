@@ -28,6 +28,12 @@ This repository is an Android-focused fork of [WezTerm](https://github.com/wezte
 
 See `docs/superpowers/plans/2026-12-26-wezterm-android-fork.md`.
 
+## Device profile
+
+- `minSdk` 24, `targetSdk` 28, `maxSdkVersion` 36 (manifest), versionName `0.0.1`.
+- Activity runs fullscreen with status bar and navigation hidden: `FLAG_FULLSCREEN` plus, on API 30+, `WindowInsetsControllerCompat` hiding system bars (transient bars on swipe), and legacy immersive sticky flags below 30.
+- The `SurfaceView` fills the window with `MATCH_PARENT` layout params.
+
 ## Build (Android)
 
 ```powershell
